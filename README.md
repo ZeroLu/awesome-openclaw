@@ -120,6 +120,7 @@ OpenClaw has 5400+ community skills. Here are some popular ones.
 | [github](https://github.com/openclaw/skills/tree/main/skills/github) | GitHub operations: PRs, Issues, CI, code search |
 | [gemini](https://github.com/openclaw/skills/tree/main/skills/gemini) | Use Gemini CLI for coding assistance |
 | [claude-code](https://github.com/openclaw/skills/tree/main/skills/claude-code-skill) | MCP integration for enhanced Claude Code |
+| [imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) | Prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs & 20,000+ gift cards via MIT MCP & Ed25519 API |
 
 ### 🌐 Browser Automation
 
