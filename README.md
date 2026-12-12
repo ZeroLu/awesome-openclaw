@@ -155,6 +155,7 @@ OpenClaw has 5400+ community skills. Here are some popular ones.
 | [slack](https://github.com/openclaw/skills/tree/main/skills/slack) | Slack bot integration |
 | [imsg](https://github.com/openclaw/skills/tree/main/skills/imsg) | iMessage integration |
 | [bluebubbles](https://github.com/openclaw/skills/tree/main/skills/bluebubbles) | BlueBubbles iMessage server |
+| [mcpmails-physical](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) | Physical USPS mail (postcards, First-Class & Certified Mail, EDDM) and custom-domain agent email via MCP + x402 |
 
 ### 🎨 Image & Video Generation
 

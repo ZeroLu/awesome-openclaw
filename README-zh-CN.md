@@ -155,6 +155,7 @@ OpenClaw 拥有 5400+ 社区技能，以下是一些热门技能。
 | [slack](https://github.com/openclaw/skills/tree/main/skills/slack) | Slack 机器人集成 |
 | [imsg](https://github.com/openclaw/skills/tree/main/skills/imsg) | iMessage 集成 |
 | [bluebubbles](https://github.com/openclaw/skills/tree/main/skills/bluebubbles) | BlueBubbles iMessage 服务器 |
+| [mcpmails-physical](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) | 通过 MCP + x402 发送真实 USPS 实体邮件（明信片、平信、挂号信、EDDM）及自定义域名邮件 |
 
 ### 🎨 图像视频生成
 
