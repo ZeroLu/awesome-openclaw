@@ -146,6 +146,7 @@ OpenClaw has 5400+ community skills. Here are some popular ones.
 | [trello](https://github.com/openclaw/skills/tree/main/skills/trello) | Trello board management |
 | [apple-notes](https://github.com/openclaw/skills/tree/main/skills/apple-notes) | Apple Notes integration |
 | [apple-reminders](https://github.com/openclaw/skills/tree/main/skills/apple-reminders) | Apple Reminders integration |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. |
 
 ### 💬 Messaging
 
