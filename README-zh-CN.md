@@ -146,6 +146,7 @@ OpenClaw 拥有 5400+ 社区技能，以下是一些热门技能。
 | [trello](https://github.com/openclaw/skills/tree/main/skills/trello) | Trello 看板管理 |
 | [apple-notes](https://github.com/openclaw/skills/tree/main/skills/apple-notes) | Apple Notes 集成 |
 | [apple-reminders](https://github.com/openclaw/skills/tree/main/skills/apple-reminders) | Apple 提醒事项集成 |
+| [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp/tree/main/skills/bump-tools-mcp) | 通过 Streamable HTTP MCP 提供 36 个音频母带、LUFS 响度、BPM/调性、分账单、版税 CSV 审计、DJ 与吉他设备工具 |
 
 ### 💬 消息通道
 

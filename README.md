@@ -146,6 +146,7 @@ OpenClaw has 5400+ community skills. Here are some popular ones.
 | [trello](https://github.com/openclaw/skills/tree/main/skills/trello) | Trello board management |
 | [apple-notes](https://github.com/openclaw/skills/tree/main/skills/apple-notes) | Apple Notes integration |
 | [apple-reminders](https://github.com/openclaw/skills/tree/main/skills/apple-reminders) | Apple Reminders integration |
+| [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp/tree/main/skills/bump-tools-mcp) | 36 deterministic audio mastering, LUFS metering, BPM/key, split sheets, royalty CSV auditing, DJ & guitar rig tools via Streamable HTTP MCP |
 
 ### 💬 Messaging
 
